@@ -169,12 +169,13 @@ body {
 
 /* Very light scaling for our illustration */
 .title {
-  color: #fff690;
+  color: #efefef;
   text-align: left;
   font-family: Work Sans;
   font-size: 6vw;
   line-height: 105%;
   margin: 0;
+  font-weight: 600;
 }
 
 .titleLite {
@@ -185,7 +186,7 @@ body {
   line-height: 105%;
   margin: 0;
   opacity: 0;
-  
+  font-weight: 200;
   
   
     -webkit-animation: fadein 3s; /* Safari, Chrome and Opera > 12.1 */
@@ -241,7 +242,8 @@ body {
   color: #000;
   opacity: 85%;
   font-size: 1vw;
-  font-family: REM;
+  font-family: Work Sans;
+  font-weight: 300;
   margin: auto;
   margin-top: 1vw;
   
@@ -252,7 +254,8 @@ body {
   color: #000;
   opacity: 85%;
   font-size: 1vw;
-  font-family: REM-Thin;
+  font-family: Work Sans;
+  font-weight: 100;
   margin: auto;
   margin-top: 1vw;
   
