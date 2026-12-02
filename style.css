@@ -140,7 +140,7 @@ END Glitch hello-app default styles
 ******************************************************************************/
 
 body {
-  font-family: HK Grotesk;
+  font-family: Figtree;
   background-image: url("https://github.com/dotBliss/dotBliss.github.io/blob/main/FoldedFabric.jpg?raw=true");
   background-repeat: no-repeat;
   background-size:cover;
@@ -165,7 +165,7 @@ body {
 .title {
   color: #fff690;
   text-align: left;
-  font-family: REM-Thin;
+  font-family: Work Sans;
   font-size: 6vw;
   line-height: 105%;
   margin: 0;
@@ -174,7 +174,7 @@ body {
 .titleLite {
   color: #fff690;
   text-align: left;
-  font-family: REM-Bold;
+  font-family: Work Sans;
   font-size: 6vw;
   line-height: 105%;
   margin: 0;
@@ -210,7 +210,7 @@ body {
   margin-bottom: 12vh;
   margin-top: 5vh;
   transform: translate(22vw, 0);
-  background-color: white;
+  color: white;
 }
 
 /* Instructions */
