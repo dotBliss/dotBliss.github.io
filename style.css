@@ -21,8 +21,8 @@ to this section's matching END comment to see page-specific styles.
   --wrapper-width: 95vh;
   --image-max-width: 300px;
   --image-margin: 3rem;
-  --font-family: "HK Grotesk";
-  --font-family-header: "HK Grotesk";
+  --font-family: "Figtree";
+  --font-family-header: "Figtree";
 }
 
 /* Basic page style resets */
@@ -34,6 +34,20 @@ to this section's matching END comment to see page-specific styles.
 }
 
 /* Import fonts */
+
+
+
+
+
+
+.figtree-<uniquifier> {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
 @font-face {
   font-family: HK Grotesk;
   src: url("https://cdn.glitch.me/605e2a51-d45f-4d87-a285-9410ad350515%2FHKGrotesk-Regular.otf?v=1603136326027")
