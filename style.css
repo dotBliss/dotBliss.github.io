@@ -150,6 +150,7 @@ body {
   background-image: url("https://github.com/dotBliss/dotBliss.github.io/blob/main/FoldedFabric.jpg?raw=true");
   background-repeat: no-repeat;
   background-size:cover;
+  background-position: center;
 }
 
 /* Page structure */
