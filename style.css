@@ -146,7 +146,7 @@ END Glitch hello-app default styles
 ******************************************************************************/
 
 body {
-  font-family: Figtree;
+  font-family: Work Sans;
   background-image: url("https://github.com/dotBliss/dotBliss.github.io/blob/main/FoldedFabric.jpg?raw=true");
   background-repeat: no-repeat;
   background-size:cover;
@@ -280,14 +280,16 @@ h2 {
   color: #000;
   opacity: 85%;
   font-size: 3vw;
-  font-family: REM;
+  font-family: Work Sans;
+  font-weight: 400;
   margin-left: 2vw;
 }
 p {
   color: #000;
   opacity: 85%;
   font-size: 1.5vw;
-  font-family: REM-Thin;
+  font-family: Work Sans;
+  font-weight: 300;
   margin-left: 6vw;
 }
 
