@@ -180,7 +180,7 @@ body {
 }
 
 .titleLite {
-  color: #fff690;
+  color: #efefef;
   text-align: left;
   font-family: Work Sans;
   font-size: 6vw;
@@ -211,10 +211,10 @@ body {
 
 /* Very light scaling for our illustration */
 .DotB {
-  max-width: 20%;
+  max-width: 35%;
   max-height: var(--image-max-width);
   margin-top: var(--image-margin);
-  opacity: 65%;
+  opacity: 90%;
   margin-bottom: 12vh;
   margin-top: 5vh;
   transform: translate(22vw, 0);
